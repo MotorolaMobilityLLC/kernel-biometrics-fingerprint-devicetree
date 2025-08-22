@@ -2,6 +2,8 @@ ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
 
 dtbo-$(CONFIG_VANTG_DTB) += canoe-fingerprint-vantg-evb-overlay.dtbo
 
+dtbo-$(CONFIG_VANTAGE_DTB) += alor-fingerprint-vantage-dvt1b-overlay.dtbo
+
 else
 
 ifeq ($(CONFIG_ARCH_CANOE), y)
