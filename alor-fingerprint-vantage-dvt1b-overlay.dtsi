@@ -6,7 +6,7 @@
 &soc {
 	qcom_qbt: qcom,qbt_handler {
 		compatible = "qcom,qbt-handler";
-		qcom,ipc-gpio = <&tlmm 147 0>;
+		qcom,ipc-gpio = <&tlmm 56 0>;
 		qcom,tp-boost = <&thp_goodix>;
 		/delete-property/ qcom,finger-detect-gpio;
 		/delete-property/ qcom,intr2-gpio;
