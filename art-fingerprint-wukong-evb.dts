@@ -1,0 +1,17 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ * base art-fingerprint.dts
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "art-fingerprint-wukong-common.dtsi"
+
+/ {
+	model = "wukong";
+	compatible = "qcom,art";
+	qcom,msm-id = <707 0x10000>, <707 0x20000>;
+	qcom,board-id = <0 0>;
+};
