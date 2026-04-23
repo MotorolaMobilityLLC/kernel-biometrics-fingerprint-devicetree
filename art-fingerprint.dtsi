@@ -12,3 +12,12 @@
 	};
 
 };
+
+&spi2 {
+	status = "okay";
+	spidev@0 {
+		compatible = "qcom,qbt-spi";
+		reg = <0>;
+		spi-max-frequency = <5000000>;
+	};
+};
