@@ -9,9 +9,11 @@
 
 #include "art-fingerprint-wukong-common.dtsi"
 
+#define WUKONG_RADIO_NA 2
+
 / {
 	model = "wukong";
 	compatible = "qcom,art";
 	qcom,msm-id = <707 0x10000>, <707 0x20000>;
-	qcom,board-id = <0 0>;
+	qcom,board-id = <0x41 9100>, <(WUKONG_RADIO_NA << 8 | 0x41) 9100>;
 };
